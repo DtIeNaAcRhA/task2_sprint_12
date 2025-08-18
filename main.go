@@ -1,6 +1,9 @@
 package main
 
+import "fmt"
+
 func main() {
+	fmt.Print(MaxInt(23, 5))
 
 }
 
